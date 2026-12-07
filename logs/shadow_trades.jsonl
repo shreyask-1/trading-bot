@@ -28033,3 +28033,6 @@
 {"timestamp": "2026-11-30T17:49:41.314406", "ticker": "TTWO", "action": "buy", "engine": "technical_fallback", "confidence": null, "conviction": 7, "price": 234.2, "reason": "liquidity filter: TTWO average volume 219,456 < 500,000"}
 {"timestamp": "2026-12-04T15:32:32.304761", "ticker": "D", "action": "buy", "engine": "gemini", "confidence": 85, "conviction": 8, "price": 69.97, "reason": "liquidity filter: D average volume 362,204 < 500,000"}
 {"timestamp": "2026-12-04T15:32:32.304877", "ticker": "UPS", "action": "buy", "engine": "gemini", "confidence": 78, "conviction": 8, "price": 121.11, "reason": "liquidity filter: UPS average volume 358,136 < 500,000"}
+{"timestamp": "2026-12-07T10:45:49.144295", "ticker": "NDAQ", "action": "buy", "engine": "gemini", "confidence": 88, "conviction": 9, "price": 111.23, "reason": "stale quote for NDAQ (222346.829708s old; limit 180s)"}
+{"timestamp": "2026-12-07T10:45:49.144400", "ticker": "BALL", "action": "buy", "engine": "gemini", "confidence": 85, "conviction": 8, "price": 66.925, "reason": "stale quote for BALL (222362.314901s old; limit 180s)"}
+{"timestamp": "2026-12-07T10:45:49.144471", "ticker": "CBRE", "action": "buy", "engine": "gemini", "confidence": 80, "conviction": 8, "price": 135.94, "reason": "stale quote for CBRE (222357.436198s old; limit 180s)"}
