@@ -28041,3 +28041,5 @@
 {"timestamp": "2026-12-08T00:12:35.162602", "ticker": "KR", "action": "buy", "engine": "technical_fallback", "confidence": null, "conviction": 6, "price": 70.32, "reason": "stale quote for KR (11540.407495s old; limit 180s)"}
 {"timestamp": "2026-12-08T00:12:35.162748", "ticker": "KVUE", "action": "buy", "engine": "technical_fallback", "confidence": null, "conviction": 8, "price": 19.34, "reason": "stale quote for KVUE (3297696.784209s old; limit 180s)"}
 {"timestamp": "2026-12-08T00:12:35.162876", "ticker": "LDOS", "action": "buy", "engine": "technical_fallback", "confidence": null, "conviction": 7, "price": 137.87, "reason": "stale quote for LDOS (11546.271417s old; limit 180s)"}
+{"timestamp": "2026-12-08T11:29:46.915173", "ticker": "BALL", "action": "buy", "engine": "gemini", "confidence": 85, "conviction": 8, "price": 66.6, "reason": "stale quote for BALL (52182.783494s old; limit 180s)"}
+{"timestamp": "2026-12-08T11:29:46.915336", "ticker": "TECH", "action": "buy", "engine": "gemini", "confidence": 80, "conviction": 8, "price": 73.0, "reason": "stale quote for TECH (570517.906944s old; limit 180s)"}
