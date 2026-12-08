@@ -28043,3 +28043,5 @@
 {"timestamp": "2026-12-08T00:12:35.162876", "ticker": "LDOS", "action": "buy", "engine": "technical_fallback", "confidence": null, "conviction": 7, "price": 137.87, "reason": "stale quote for LDOS (11546.271417s old; limit 180s)"}
 {"timestamp": "2026-12-08T11:29:46.915173", "ticker": "BALL", "action": "buy", "engine": "gemini", "confidence": 85, "conviction": 8, "price": 66.6, "reason": "stale quote for BALL (52182.783494s old; limit 180s)"}
 {"timestamp": "2026-12-08T11:29:46.915336", "ticker": "TECH", "action": "buy", "engine": "gemini", "confidence": 80, "conviction": 8, "price": 73.0, "reason": "stale quote for TECH (570517.906944s old; limit 180s)"}
+{"timestamp": "2026-12-08T22:49:30.806383", "ticker": "MSI", "action": "buy", "engine": "gemini", "confidence": 88, "conviction": 9, "price": 553.43, "reason": "stale quote for MSI (6568.914735s old; limit 180s)"}
+{"timestamp": "2026-12-08T22:49:30.806556", "ticker": "JBHT", "action": "buy", "engine": "gemini", "confidence": 84, "conviction": 8, "price": 232.46, "reason": "stale quote for JBHT (6574.794091s old; limit 180s)"}
