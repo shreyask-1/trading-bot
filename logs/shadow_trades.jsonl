@@ -28055,3 +28055,6 @@
 {"timestamp": "2026-12-10T10:59:48.928101", "ticker": "GD", "action": "buy", "engine": "technical_fallback", "confidence": null, "conviction": 7, "price": 379.185, "reason": "stale quote for GD (50399.644295s old; limit 180s)"}
 {"timestamp": "2026-12-16T12:59:50.259413", "ticker": "WDC", "action": "buy", "engine": "gemini", "confidence": 85, "conviction": 8, "price": 313.255, "reason": "stale quote for WDC (57585.410447s old; limit 180s)"}
 {"timestamp": "2026-12-16T12:59:50.259607", "ticker": "WELL", "action": "buy", "engine": "gemini", "confidence": 82, "conviction": 8, "price": 251.36, "reason": "stale quote for WELL (57604.291961s old; limit 180s)"}
+{"timestamp": "2026-12-17T15:30:26.450876", "ticker": "ORCL", "action": "buy", "engine": "gemini", "confidence": 92, "conviction": 9, "price": 117.57, "reason": "market data unavailable for ORCL (bid/ask spread missing)"}
+{"timestamp": "2026-12-17T15:30:26.564851", "ticker": "HAS", "action": "buy", "engine": "gemini", "confidence": 92, "conviction": 9, "price": 118.4, "reason": "stale quote for HAS (183.91839s old; limit 180s)"}
+{"timestamp": "2026-12-17T15:30:26.693193", "ticker": "QCOM", "action": "buy", "engine": "gemini", "confidence": 85, "conviction": 8, "price": 165.37, "reason": "liquidity filter: QCOM average volume 381,159 < 500,000"}
