@@ -28061,3 +28061,5 @@
 {"timestamp": "2026-12-17T20:10:01.668840", "ticker": "ON", "action": "buy", "engine": "gemini", "confidence": 90, "conviction": 9, "price": 69.84, "reason": "liquidity filter: ON average volume 390,186 < 500,000"}
 {"timestamp": "2026-12-17T20:10:01.669032", "ticker": "WDC", "action": "buy", "engine": "gemini", "confidence": 85, "conviction": 8, "price": 382.12, "reason": "liquidity filter: WDC average volume 292,277 < 500,000"}
 {"timestamp": "2026-12-17T20:10:01.669228", "ticker": "CDNS", "action": "buy", "engine": "gemini", "confidence": 80, "conviction": 8, "price": 322.98, "reason": "liquidity filter: CDNS average volume 119,546 < 500,000"}
+{"timestamp": "2026-12-18T00:02:39.070335", "ticker": "ON", "action": "buy", "engine": "gemini", "confidence": 85, "conviction": 9, "price": 70.8, "reason": "stale quote for ON (10947.623591s old; limit 180s)"}
+{"timestamp": "2026-12-18T00:02:39.070504", "ticker": "APP", "action": "buy", "engine": "gemini", "confidence": 78, "conviction": 8, "price": 450.17, "reason": "stale quote for APP (10957.908397s old; limit 180s)"}
