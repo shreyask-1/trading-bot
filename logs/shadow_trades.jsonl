@@ -28070,3 +28070,6 @@
 {"timestamp": "2026-12-18T18:31:39.590645", "ticker": "AMZN", "action": "buy", "engine": "gemini", "confidence": 81, "conviction": 8, "price": 266.05, "reason": "market data unavailable for AMZN (bid/ask spread missing)"}
 {"timestamp": "2026-12-21T18:25:18.914185", "ticker": "HON", "action": "buy", "engine": "technical_fallback", "confidence": null, "conviction": 6, "price": 228.69, "reason": "liquidity filter: HON average volume 124,895 < 500,000"}
 {"timestamp": "2026-12-21T18:25:18.914324", "ticker": "HWM", "action": "buy", "engine": "technical_fallback", "confidence": null, "conviction": 7, "price": 245.03, "reason": "liquidity filter: HWM average volume 122,614 < 500,000"}
+{"timestamp": "2026-12-22T16:20:13.120111", "ticker": "ON", "action": "buy", "engine": "gemini", "confidence": 85, "conviction": 9, "price": 67.225, "reason": "liquidity filter: ON average volume 404,919 < 500,000"}
+{"timestamp": "2026-12-22T16:20:13.120246", "ticker": "VZ", "action": "buy", "engine": "gemini", "confidence": 72, "conviction": 7, "price": 50.36, "reason": "market data unavailable for VZ (bid/ask spread missing)"}
+{"timestamp": "2026-12-22T16:20:13.120356", "ticker": "WAT", "action": "buy", "engine": "gemini", "confidence": 68, "conviction": 7, "price": 483.99, "reason": "liquidity filter: WAT average volume 58,530 < 500,000"}
