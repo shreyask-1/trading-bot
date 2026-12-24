@@ -28075,3 +28075,6 @@
 {"timestamp": "2026-12-22T16:20:13.120356", "ticker": "WAT", "action": "buy", "engine": "gemini", "confidence": 68, "conviction": 7, "price": 483.99, "reason": "liquidity filter: WAT average volume 58,530 < 500,000"}
 {"timestamp": "2026-12-23T16:07:43.238096", "ticker": "HUM", "action": "buy", "engine": "gemini", "confidence": 89, "conviction": 9, "price": 432.47, "reason": "liquidity filter: HUM average volume 68,559 < 500,000"}
 {"timestamp": "2026-12-24T09:39:26.047933", "ticker": "SOLV", "action": "buy", "engine": "gemini", "confidence": 91, "conviction": 9, "price": 88.75, "reason": "stale quote for SOLV (45562.902776s old; limit 180s)"}
+{"timestamp": "2026-12-24T16:55:55.512564", "ticker": "META", "action": "buy", "engine": "gemini", "confidence": 92, "conviction": 9, "price": 737.53, "reason": "market data unavailable for META (bid/ask spread missing)"}
+{"timestamp": "2026-12-24T16:55:55.512676", "ticker": "SOLV", "action": "buy", "engine": "gemini", "confidence": 91, "conviction": 9, "price": 90.085, "reason": "stale quote for SOLV (441.540429s old; limit 180s)"}
+{"timestamp": "2026-12-24T16:55:55.512752", "ticker": "NVDA", "action": "buy", "engine": "gemini", "confidence": 88, "conviction": 9, "price": 142.445, "reason": "market data unavailable for NVDA (bid/ask spread missing)"}
