@@ -28078,3 +28078,5 @@
 {"timestamp": "2026-12-24T16:55:55.512564", "ticker": "META", "action": "buy", "engine": "gemini", "confidence": 92, "conviction": 9, "price": 737.53, "reason": "market data unavailable for META (bid/ask spread missing)"}
 {"timestamp": "2026-12-24T16:55:55.512676", "ticker": "SOLV", "action": "buy", "engine": "gemini", "confidence": 91, "conviction": 9, "price": 90.085, "reason": "stale quote for SOLV (441.540429s old; limit 180s)"}
 {"timestamp": "2026-12-24T16:55:55.512752", "ticker": "NVDA", "action": "buy", "engine": "gemini", "confidence": 88, "conviction": 9, "price": 142.445, "reason": "market data unavailable for NVDA (bid/ask spread missing)"}
+{"timestamp": "2026-12-28T09:02:10.846356", "ticker": "NDAQ", "action": "buy", "engine": "gemini", "confidence": 83, "conviction": 8, "price": 115.165, "reason": "stale quote for NDAQ (313329.47094s old; limit 180s)"}
+{"timestamp": "2026-12-28T09:02:10.846483", "ticker": "EXR", "action": "buy", "engine": "gemini", "confidence": 74, "conviction": 7, "price": 158.92, "reason": "stale quote for EXR (313330.90571s old; limit 180s)"}
