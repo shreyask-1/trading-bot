@@ -28082,3 +28082,7 @@
 {"timestamp": "2026-12-28T09:02:10.846483", "ticker": "EXR", "action": "buy", "engine": "gemini", "confidence": 74, "conviction": 7, "price": 158.92, "reason": "stale quote for EXR (313330.90571s old; limit 180s)"}
 {"timestamp": "2026-12-28T20:29:19.103796", "ticker": "ON", "action": "buy", "engine": "gemini", "confidence": 85, "conviction": 9, "price": 68.85, "reason": "liquidity filter: ON average volume 408,071 < 500,000"}
 {"timestamp": "2026-12-28T20:29:19.103913", "ticker": "FDX", "action": "buy", "engine": "gemini", "confidence": 78, "conviction": 8, "price": 315.39, "reason": "liquidity filter: FDX average volume 57,178 < 500,000"}
+{"timestamp": "2026-12-29T11:51:42.285492", "ticker": "LH", "action": "buy", "engine": "technical_fallback", "confidence": null, "conviction": 6, "price": 382.43, "reason": "stale quote for LH (53493.726334s old; limit 180s)"}
+{"timestamp": "2026-12-29T11:51:42.285603", "ticker": "LHX", "action": "buy", "engine": "technical_fallback", "confidence": null, "conviction": 6, "price": 273.28, "reason": "stale quote for LHX (53495.347849s old; limit 180s)"}
+{"timestamp": "2026-12-29T11:51:42.285672", "ticker": "LII", "action": "buy", "engine": "technical_fallback", "confidence": null, "conviction": 7, "price": 355.89, "reason": "stale quote for LII (53488.32849s old; limit 180s)"}
+{"timestamp": "2026-12-29T11:51:42.285737", "ticker": "LMT", "action": "buy", "engine": "technical_fallback", "confidence": null, "conviction": 7, "price": 623.74, "reason": "stale quote for LMT (53496.52519s old; limit 180s)"}
