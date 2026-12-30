@@ -28093,3 +28093,6 @@
 {"timestamp": "2026-12-29T19:25:15.803074", "ticker": "UDR", "action": "buy", "engine": "technical_fallback", "confidence": null, "conviction": 6, "price": 38.345, "reason": "liquidity filter: UDR average volume 273,727 < 500,000"}
 {"timestamp": "2026-12-29T19:25:15.811917", "ticker": "UPS", "action": "buy", "engine": "technical_fallback", "confidence": null, "conviction": 8, "price": 115.855, "reason": "liquidity filter: UPS average volume 241,869 < 500,000"}
 {"timestamp": "2026-12-29T19:25:15.822480", "ticker": "URI", "action": "buy", "engine": "technical_fallback", "confidence": null, "conviction": 6, "price": 1128.93, "reason": "liquidity filter: URI average volume 32,861 < 500,000"}
+{"timestamp": "2026-12-30T16:41:48.098887", "ticker": "NDAQ", "action": "buy", "engine": "gemini", "confidence": 88, "conviction": 9, "price": 115.13, "reason": "liquidity filter: NDAQ average volume 158,992 < 500,000"}
+{"timestamp": "2026-12-30T16:41:48.099064", "ticker": "GEN", "action": "buy", "engine": "gemini", "confidence": 85, "conviction": 9, "price": 34.795, "reason": "liquidity filter: GEN average volume 359,196 < 500,000"}
+{"timestamp": "2026-12-30T16:41:48.099214", "ticker": "ZBRA", "action": "buy", "engine": "gemini", "confidence": 82, "conviction": 8, "price": 327.77, "reason": "stale quote for ZBRA (354.896029s old; limit 180s)"}
