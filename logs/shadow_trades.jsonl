@@ -28097,3 +28097,4 @@
 {"timestamp": "2026-12-30T16:41:48.099064", "ticker": "GEN", "action": "buy", "engine": "gemini", "confidence": 85, "conviction": 9, "price": 34.795, "reason": "liquidity filter: GEN average volume 359,196 < 500,000"}
 {"timestamp": "2026-12-30T16:41:48.099214", "ticker": "ZBRA", "action": "buy", "engine": "gemini", "confidence": 82, "conviction": 8, "price": 327.77, "reason": "stale quote for ZBRA (354.896029s old; limit 180s)"}
 {"timestamp": "2026-12-30T22:35:22.034968", "ticker": "GEN", "action": "buy", "engine": "gemini", "confidence": 88, "conviction": 9, "price": 34.875, "reason": "stale quote for GEN (5711.178493s old; limit 180s)"}
+{"timestamp": "2026-12-31T11:45:39.040202", "ticker": "NDAQ", "action": "buy", "engine": "gemini", "confidence": 83, "conviction": 8, "price": 115.59, "reason": "stale quote for NDAQ (53133.0574s old; limit 180s)"}
